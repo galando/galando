@@ -125,13 +125,14 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
-2. ❗ Closed issue [#47](https://github.com/galando/agentic-sdlc/issues/47) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-11-28</sub>
-3. 💪 Opened PR [#51](https://github.com/galando/agentic-sdlc/pull/51) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-11-28</sub>
-4. 💪 Opened PR [#120](https://github.com/galando/temper/pull/120) in [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
-5. 🏷️ Released [9.8.5](https://github.com/galando/temper/releases/tag/9.8.5) of [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
-6. 💪 Opened PR [#119](https://github.com/galando/temper/pull/119) in [galando/temper](https://github.com/galando/temper) <sub>2026-11-23</sub>
-7. 💪 Opened PR [#118](https://github.com/galando/temper/pull/118) in [galando/temper](https://github.com/galando/temper) <sub>2026-11-22</sub>
+1. 🔨 Pushed to [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-12-02</sub>
+2. ❗ Closed issue [#45](https://github.com/galando/agentic-sdlc/issues/45) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-12-02</sub>
+3. 💪 Opened PR [#52](https://github.com/galando/agentic-sdlc/pull/52) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-12-02</sub>
+4. 🔨 Pushed to [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
+5. ❗ Closed issue [#47](https://github.com/galando/agentic-sdlc/issues/47) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-11-28</sub>
+6. 💪 Opened PR [#51](https://github.com/galando/agentic-sdlc/pull/51) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-11-28</sub>
+7. 💪 Opened PR [#120](https://github.com/galando/temper/pull/120) in [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
+8. 🏷️ Released [9.8.5](https://github.com/galando/temper/releases/tag/9.8.5) of [galando/temper](https://github.com/galando/temper) <sub>2026-11-27</sub>
 <!--END_SECTION:activity-->
 
 ---
