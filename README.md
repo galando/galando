@@ -127,7 +127,7 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-14</sub>
+1. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-16</sub>
 2. 🔨 Pushed to [galando/temper](https://github.com/galando/temper) <sub>2026-12-11</sub>
 3. 💪 Opened PR [#7](https://github.com/bookingcom/temper/pull/7) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-11</sub>
 4. 💪 Opened PR [#121](https://github.com/galando/temper/pull/121) in [galando/temper](https://github.com/galando/temper) <sub>2026-12-10</sub>
