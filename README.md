@@ -127,14 +127,14 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-17</sub>
-2. 💪 Opened PR [#8](https://github.com/bookingcom/temper/pull/8) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-17</sub>
-3. 🔨 Pushed to [galando/temper](https://github.com/galando/temper) <sub>2026-12-11</sub>
-4. 💪 Opened PR [#7](https://github.com/bookingcom/temper/pull/7) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-11</sub>
-5. 💪 Opened PR [#121](https://github.com/galando/temper/pull/121) in [galando/temper](https://github.com/galando/temper) <sub>2026-12-10</sub>
-6. ❗ Closed issue [#45](https://github.com/galando/agentic-sdlc/issues/45) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-12-02</sub>
-7. 💪 Opened PR [#52](https://github.com/galando/agentic-sdlc/pull/52) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-12-02</sub>
-8. ❗ Closed issue [#47](https://github.com/galando/agentic-sdlc/issues/47) in [galando/agentic-sdlc](https://github.com/galando/agentic-sdlc) <sub>2026-11-28</sub>
+1. 🏷️ Released [Temper 0.1.2](https://github.com/bookingcom/temper/releases/tag/v0.1.2) of [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-19</sub>
+2. 💪 Opened PR [#11](https://github.com/bookingcom/temper/pull/11) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-19</sub>
+3. 💪 Opened PR [#10](https://github.com/bookingcom/temper/pull/10) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-18</sub>
+4. 💪 Opened PR [#9](https://github.com/bookingcom/temper/pull/9) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-18</sub>
+5. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-17</sub>
+6. 💪 Opened PR [#8](https://github.com/bookingcom/temper/pull/8) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-17</sub>
+7. 🔨 Pushed to [galando/temper](https://github.com/galando/temper) <sub>2026-12-11</sub>
+8. 💪 Opened PR [#7](https://github.com/bookingcom/temper/pull/7) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-11</sub>
 <!--END_SECTION:activity-->
 
 ---
