@@ -13,8 +13,8 @@
   <a href="https://www.linkedin.com/in/galnaor/">
     <img src="https://img.shields.io/badge/LinkedIn-galnaor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:galando@gmail.com">
-    <img src="https://img.shields.io/badge/Email-galando@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:gal@galnaor.dev">
+    <img src="https://img.shields.io/badge/Email-gal@galnaor.dev-EA4335?style=for-the-badge" alt="Email" />
   </a>
   <a href="https://github.com/galando?tab=repositories&sort=stargazers">
     <img src="https://img.shields.io/github/stars/galando?style=for-the-badge&logo=github&label=Total%20stars&color=e3b341" alt="Total GitHub stars" />
@@ -60,7 +60,7 @@
 flowchart LR
     spec["Spec (PIV + Spec-Kit)"] --> impl["Agents implement (strict TDD)"]
     impl --> gates["Quality gates (Temper @ Booking.com)"]
-    gates --> ci["CI decides (Agentic SDLC)"]
+    gates --> ci["CI decides"]
     ci --> merge["Human merges"]
 ```
 
@@ -76,14 +76,12 @@ flowchart LR
 | **[temper](https://github.com/bookingcom/temper)** <br/><img src="https://img.shields.io/badge/creator%20%26%20maintainer-Gal%20Naor-0891B2?style=flat-square" alt="Creator and maintainer: Gal Naor" /> | Makes AI-written code earn its merge: tests that fail first, an independent review, and checks a script judges from recorded evidence, with a human approving the intent, the plan and the result. A Claude Code plugin. <br/>**I created Temper, and I build and maintain it at Booking.com.** 📖 [Docs](https://bookingcom.github.io/temper/) · 💻 [bookingcom/temper](https://github.com/bookingcom/temper) · 🗄️ [original repo](https://github.com/galando/temper) (archived) | <a href="https://github.com/bookingcom/temper/stargazers"><img src="https://img.shields.io/github/stars/bookingcom/temper?style=flat-square&logo=github&label=stars&color=e3b341" alt="bookingcom/temper stars" /></a><br/><a href="https://github.com/galando/temper/stargazers"><img src="https://img.shields.io/github/stars/galando/temper?style=flat-square&logo=github&label=original&color=lightgrey" alt="galando/temper stars" /></a> |
 | **[piv-speckit](https://github.com/galando/piv-speckit)** | PIV (Prime-Implement-Validate) + Spec-Kit: structured specs and strict TDD for AI-assisted development. Works with Claude Code, Cursor, and Copilot. | <a href="https://github.com/galando/piv-speckit/stargazers"><img src="https://img.shields.io/github/stars/galando/piv-speckit?style=flat-square&logo=github&label=stars&color=e3b341" alt="piv-speckit stars" /></a> |
 | **[tokenomics](https://github.com/galando/tokenomics)** | CLI that analyzes your Claude Code session history, finds patterns that waste tokens, and gives you personalized advice. | <a href="https://github.com/galando/tokenomics/stargazers"><img src="https://img.shields.io/github/stars/galando/tokenomics?style=flat-square&logo=github&label=stars&color=e3b341" alt="tokenomics stars" /></a> |
-| **[agentic-sdlc](https://github.com/galando/agentic-sdlc)** | GitHub template for an autonomous-agent SDLC: **agents propose, CI decides, a human merges.** | <a href="https://github.com/galando/agentic-sdlc/stargazers"><img src="https://img.shields.io/github/stars/galando/agentic-sdlc?style=flat-square&logo=github&label=stars&color=e3b341" alt="agentic-sdlc stars" /></a> |
 | **[tank](https://github.com/tankpkg/tank)** | Security-focused package manager for AI agent capabilities. | <a href="https://github.com/tankpkg/tank/stargazers"><img src="https://img.shields.io/github/stars/tankpkg/tank?style=flat-square&logo=github&label=stars&color=e3b341" alt="tank stars" /></a> |
 
 <details>
 <summary>🎲 Side quests</summary>
 <br/>
 
-- **[dip-scanner](https://github.com/galando/dip-scanner)**: S&P 500 quality-dip scanner, a Telegram bot that finds strong companies on hard dips.
 - **[world-cup-2026-predictor](https://github.com/galando/world-cup-2026-predictor)**: settling football arguments with code. ⚽
 
 </details>
