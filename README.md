@@ -125,14 +125,14 @@ flowchart LR
 ## ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 🔨 Pushed to [galando/galando.github.io](https://github.com/galando/galando.github.io) <sub>2026-12-25</sub>
-2. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-24</sub>
-3. 💪 Opened PR [#14](https://github.com/bookingcom/temper/pull/14) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-24</sub>
-4. 💪 Opened PR [#13](https://github.com/bookingcom/temper/pull/13) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-23</sub>
-5. 💪 Opened PR [#12](https://github.com/bookingcom/temper/pull/12) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-21</sub>
-6. 🏷️ Released [Temper 0.1.2](https://github.com/bookingcom/temper/releases/tag/v0.1.2) of [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-19</sub>
-7. 💪 Opened PR [#11](https://github.com/bookingcom/temper/pull/11) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-19</sub>
-8. 💪 Opened PR [#10](https://github.com/bookingcom/temper/pull/10) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-18</sub>
+1. 💪 Opened PR [#1](https://github.com/galando/hebrew-for-two/pull/1) in [galando/hebrew-for-two](https://github.com/galando/hebrew-for-two) <sub>2026-12-30</sub>
+2. 🔨 Pushed to [galando/galando.github.io](https://github.com/galando/galando.github.io) <sub>2026-12-29</sub>
+3. 💪 Opened PR [#1](https://github.com/galando/galando.github.io/pull/1) in [galando/galando.github.io](https://github.com/galando/galando.github.io) <sub>2026-12-29</sub>
+4. 🔨 Pushed to [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-24</sub>
+5. 💪 Opened PR [#14](https://github.com/bookingcom/temper/pull/14) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-24</sub>
+6. 💪 Opened PR [#13](https://github.com/bookingcom/temper/pull/13) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-23</sub>
+7. 💪 Opened PR [#12](https://github.com/bookingcom/temper/pull/12) in [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-21</sub>
+8. 🏷️ Released [Temper 0.1.2](https://github.com/bookingcom/temper/releases/tag/v0.1.2) of [bookingcom/temper](https://github.com/bookingcom/temper) <sub>2026-12-19</sub>
 <!--END_SECTION:activity-->
 
 ---
